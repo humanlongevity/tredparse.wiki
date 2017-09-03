@@ -91,4 +91,4 @@ tredplot.py likelihood2 work/t001.json --tred HD
 
 This generates the following plot:
 
-![](https://dl.dropboxusercontent.com/u/15937715/Data/TREDPARSE/likelihood2.png)
+![](https://www.dropbox.com/s/2mmfjjpnmcl4jlo/likelihood2.png)
